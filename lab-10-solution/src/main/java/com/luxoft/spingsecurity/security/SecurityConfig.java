@@ -80,7 +80,7 @@ public class SecurityConfig {
 
     /**
      * OidcUserRequest - описывает запрос к Oidc-провайдеру, который отдает информацию о пользователе
-     * OidcUser - описывает информацию о пользователе, которая была возвращена от Oidc-провайдера
+     * OidcUser - описывает информацию о пользователе, которая была возвращена от  Oidc-провайдера
      */
     @Bean
     public OAuth2UserService<OidcUserRequest, OidcUser> oAuth2UserService() {
